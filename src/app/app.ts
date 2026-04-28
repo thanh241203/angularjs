@@ -1,9 +1,10 @@
 import { Component, signal, computed  } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { LearnInterpolation } from '../learn-interpolation/learn-interpolation';
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  imports: [LearnInterpolation],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
